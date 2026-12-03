@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="358" viewBox="0 0 560 358" role="img">
+  <title>Задание 1. Вариант 1</title>
+  <rect width="560" height="358" rx="10" fill="#171c26"/>
+  <path d="M10 0H550Q560 0 560 10V42H0V10Q0 0 10 0Z" fill="#252e3d"/>
+  <text x="20" y="27" fill="#d9e2f0" font-family="DejaVu Sans, sans-serif" font-size="15">Задание 1. Вариант 1</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="15" xml:space="preserve">
+    <text x="20" y="66" fill="#e6edf7">Выберите задание: 1</text>
+    <text x="20" y="88" fill="#e6edf7">Сколько чисел записать? 6 7</text>
+    <text x="20" y="110" fill="#ffcb82">Введите одно целое число от 1 до 10000.</text>
+    <text x="20" y="132" fill="#e6edf7">Сколько чисел записать? 8</text>
+    <text x="20" y="154" fill="#e6edf7">Чётные числа: -36 96 -56 86</text>
+    <text x="20" y="176" fill="#e6edf7">Исходный файл: lab5-run-1/task1_input.bin</text>
+    <text x="20" y="198" fill="#e6edf7">Результат: lab5-run-1/task1_even.bin</text>
+    <text x="20" y="220" fill="#e6edf7"></text>
+    <text x="20" y="242" fill="#93d5aa">$ od -An -v -td4 lab5-run-1/task1_input.bin</text>
+    <text x="20" y="264" fill="#e6edf7">         -19         -36          96         -56</text>
+    <text x="20" y="286" fill="#e6edf7">          33          69          86          39</text>
+    <text x="20" y="308" fill="#93d5aa">$ od -An -v -td4 lab5-run-1/task1_even.bin</text>
+    <text x="20" y="330" fill="#e6edf7">         -36          96         -56          86</text>
+  </g>
+</svg>

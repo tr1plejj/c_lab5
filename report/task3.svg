@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="608" height="468" viewBox="0 0 608 468" role="img">
+  <title>Задание 3. Вариант 1</title>
+  <rect width="608" height="468" rx="10" fill="#171c26"/>
+  <path d="M10 0H598Q608 0 608 10V42H0V10Q0 0 10 0Z" fill="#252e3d"/>
+  <text x="20" y="27" fill="#d9e2f0" font-family="DejaVu Sans, sans-serif" font-size="15">Задание 3. Вариант 1</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="15" xml:space="preserve">
+    <text x="20" y="66" fill="#e6edf7">Выберите задание: 3</text>
+    <text x="20" y="88" fill="#e6edf7">Число пассажиров: 2</text>
+    <text x="20" y="110" fill="#e6edf7">Пассажир 1</text>
+    <text x="20" y="132" fill="#e6edf7">Число единиц багажа: 2</text>
+    <text x="20" y="154" fill="#e6edf7">Название: Чемодан</text>
+    <text x="20" y="176" fill="#e6edf7">Масса (кг): 3</text>
+    <text x="20" y="198" fill="#e6edf7">Название: Сумка</text>
+    <text x="20" y="220" fill="#e6edf7">Масса (кг): 4,0001</text>
+    <text x="20" y="242" fill="#ffcb82">Введите массу от 0,001 до 1000 кг с точностью до грамма.</text>
+    <text x="20" y="264" fill="#e6edf7">Масса (кг): 5,000</text>
+    <text x="20" y="286" fill="#e6edf7">Пассажир 2</text>
+    <text x="20" y="308" fill="#e6edf7">Число единиц багажа: 1</text>
+    <text x="20" y="330" fill="#e6edf7">Название: Коробка</text>
+    <text x="20" y="352" fill="#e6edf7">Масса (кг): 7</text>
+    <text x="20" y="374" fill="#e6edf7">Допустимое отклонение m (кг): 1</text>
+    <text x="20" y="396" fill="#e6edf7">Общая средняя масса: 5.000 кг</text>
+    <text x="20" y="418" fill="#e6edf7">Пассажир 1 (4.000 кг в среднем): [Чемодан] [Сумка]</text>
+    <text x="20" y="440" fill="#e6edf7">Исходный файл: lab5-run-1/task3_luggage.bin</text>
+  </g>
+</svg>

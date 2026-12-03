@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="336" viewBox="0 0 560 336" role="img">
+  <title>Задание 5. Вариант 1</title>
+  <rect width="560" height="336" rx="10" fill="#171c26"/>
+  <path d="M10 0H550Q560 0 560 10V42H0V10Q0 0 10 0Z" fill="#252e3d"/>
+  <text x="20" y="27" fill="#d9e2f0" font-family="DejaVu Sans, sans-serif" font-size="15">Задание 5. Вариант 1</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="15" xml:space="preserve">
+    <text x="20" y="66" fill="#e6edf7">Выберите задание: 5</text>
+    <text x="20" y="88" fill="#e6edf7">Сколько чисел записать? 7</text>
+    <text x="20" y="110" fill="#e6edf7">Чисел в строке: 1</text>
+    <text x="20" y="132" fill="#ffcb82">Введите одно целое число от 2 до 7.</text>
+    <text x="20" y="154" fill="#e6edf7">Чисел в строке: 3</text>
+    <text x="20" y="176" fill="#e6edf7">Сумма чисел: 157</text>
+    <text x="20" y="198" fill="#e6edf7">Исходный файл: lab5-run-1/task5_input.txt</text>
+    <text x="20" y="220" fill="#e6edf7"></text>
+    <text x="20" y="242" fill="#93d5aa">$ cat lab5-run-1/task5_input.txt</text>
+    <text x="20" y="264" fill="#e6edf7">24 48 -5</text>
+    <text x="20" y="286" fill="#e6edf7">37 63 -61</text>
+    <text x="20" y="308" fill="#e6edf7">51</text>
+  </g>
+</svg>

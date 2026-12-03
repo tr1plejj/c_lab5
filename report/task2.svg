@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="358" viewBox="0 0 560 358" role="img">
+  <title>Задание 2. Вариант 1</title>
+  <rect width="560" height="358" rx="10" fill="#171c26"/>
+  <path d="M10 0H550Q560 0 560 10V42H0V10Q0 0 10 0Z" fill="#252e3d"/>
+  <text x="20" y="27" fill="#d9e2f0" font-family="DejaVu Sans, sans-serif" font-size="15">Задание 2. Вариант 1</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="15" xml:space="preserve">
+    <text x="20" y="66" fill="#e6edf7">Выберите задание: 2</text>
+    <text x="20" y="88" fill="#e6edf7">Сколько чисел записать? 4</text>
+    <text x="20" y="110" fill="#e6edf7">Размер матрицы n: 0</text>
+    <text x="20" y="132" fill="#ffcb82">Введите одно целое число от 1 до 100.</text>
+    <text x="20" y="154" fill="#e6edf7">Размер матрицы n: 3</text>
+    <text x="20" y="176" fill="#e6edf7">Матрица после перестановки:</text>
+    <text x="20" y="198" fill="#e6edf7">52 -99 92</text>
+    <text x="20" y="220" fill="#e6edf7">0 48 0</text>
+    <text x="20" y="242" fill="#e6edf7">0 0 0</text>
+    <text x="20" y="264" fill="#e6edf7">Исходный файл: lab5-run-1/task2_input.bin</text>
+    <text x="20" y="286" fill="#e6edf7"></text>
+    <text x="20" y="308" fill="#93d5aa">$ od -An -v -td4 lab5-run-1/task2_input.bin</text>
+    <text x="20" y="330" fill="#e6edf7">          52          92         -99          48</text>
+  </g>
+</svg>

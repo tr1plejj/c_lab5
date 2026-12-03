@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="402" viewBox="0 0 560 402" role="img">
+  <title>Задание 6. Вариант 1</title>
+  <rect width="560" height="402" rx="10" fill="#171c26"/>
+  <path d="M10 0H550Q560 0 560 10V42H0V10Q0 0 10 0Z" fill="#252e3d"/>
+  <text x="20" y="27" fill="#d9e2f0" font-family="DejaVu Sans, sans-serif" font-size="15">Задание 6. Вариант 1</text>
+  <g font-family="DejaVu Sans Mono, monospace" font-size="15" xml:space="preserve">
+    <text x="20" y="66" fill="#e6edf7">Выберите задание: 6</text>
+    <text x="20" y="88" fill="#e6edf7">Сколько строк записать? 5</text>
+    <text x="20" y="110" fill="#e6edf7">Строка 1: чай</text>
+    <text x="20" y="132" fill="#e6edf7">Строка 2: summer</text>
+    <text x="20" y="154" fill="#e6edf7">Строка 3: winter</text>
+    <text x="20" y="176" fill="#e6edf7">Строка 4: cat</text>
+    <text x="20" y="198" fill="#e6edf7">Строка 5: дом</text>
+    <text x="20" y="220" fill="#e6edf7">Короткая строка: [чай]</text>
+    <text x="20" y="242" fill="#e6edf7">Длинная строка: [summer]</text>
+    <text x="20" y="264" fill="#e6edf7">Исходный файл: lab5-run-1/task6_input.txt</text>
+    <text x="20" y="286" fill="#e6edf7">Результат: lab5-run-1/task6_extreme.txt</text>
+    <text x="20" y="308" fill="#e6edf7"></text>
+    <text x="20" y="330" fill="#93d5aa">$ cat lab5-run-1/task6_extreme.txt</text>
+    <text x="20" y="352" fill="#e6edf7">чай</text>
+    <text x="20" y="374" fill="#e6edf7">summer</text>
+  </g>
+</svg>
